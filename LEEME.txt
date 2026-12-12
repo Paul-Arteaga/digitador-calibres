@@ -1,0 +1,22 @@
+DIGITADOR DE CALIBRES
+
+Requisito: Python 3.10 o superior (python.org; en Windows marca "Add Python to PATH").
+
+1. Descomprime la carpeta.
+2. Windows: doble clic en iniciar.bat   |   Mac/Linux: ./iniciar.sh
+   La primera vez instala todo y descarga el modelo de voz (~500 MB).
+3. Se abre el navegador. Sube el Excel, sube los audios, toca "Transcribir audios".
+4. Revisa correcciones, avisos y la grilla (puedes corregir valores) y toca "Descargar Excel lleno".
+
+MODO INTELIGENTE (recomendado)
+Pega tu clave API de Claude en el menú lateral. Sácala en console.anthropic.com > API Keys
+(requiere cargar saldo; cada audio cuesta muy poco).
+Para no pegarla cada vez, en Windows abre una terminal una vez y escribe:
+   setx ANTHROPIC_API_KEY "tu-clave"
+y vuelve a abrir el programa.
+Con la IA entiende: "fruto 17, 24,1... chuta, vamos de nuevo, 17, 23,2" -> el 17 queda en 23,2.
+Sin clave usa reglas: también toma la última medida dicha, pero entiende menos frases.
+
+Cómo dictar cada audio:
+  "Huerto Potrerillo. Planta uno. Fruto uno, diecinueve coma dos. Fruto dos, dieciocho coma cuatro..."
+Si el audio no dice la planta, usa el número del nombre del archivo (ej. planta3.ogg) o el orden de subida.

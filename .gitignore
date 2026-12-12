@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.xlsx
+*.ogg
+*.opus
+*.mp3
+*.m4a
+*.wav
+clave_api.txt
+.env
